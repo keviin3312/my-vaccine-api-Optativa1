@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏥 MyVaccine Web Application
 
 ## 📝 Descripción
@@ -193,3 +194,7 @@ Al seguir estos pasos y consideraciones, podrás acceder a tu servicio desde cua
 
 ©️ Licencia
 Este proyecto está licenciado bajo la Licencia MIT - vea el archivo LICENSE.md para más detalles.
+=======
+# my-vaccine-api-Optativa1
+Proyecto de gestion de vacunas, entregable de Optativa1
+>>>>>>> a37c4ef13025ecf3048616a84c3398581031b865
